@@ -8,6 +8,8 @@
 </head>
 <body>
 <main>
+<nav aria-label="Sprache / Language"><a href="#de" lang="de">Deutsch</a> <a href="#en" lang="en">English</a> <a href="#fr" lang="fr">Français</a> <a href="#es" lang="es">Español</a></nav>
+<section lang="de" id="de">
 <h1>Hilfe zu Kofferchaos</h1>
 <p>Du hast eine Frage oder etwas klappt nicht? Schreib an <a href="mailto:mollingtom1@gmail.com">mollingtom1@gmail.com</a>.</p>
 
@@ -26,7 +28,87 @@
 <h2>Mein Spielstand ist weg</h2>
 <p>Der Spielstand liegt nur auf deinem Gerät. Löschst du die App, wird er mit gelöscht. Käufe kannst du trotzdem wiederherstellen.</p>
 
+<h2>Wie stelle ich die Sprache um?</h2>
+<p>Tippe auf der Startseite ganz unten auf die Flagge.</p>
+
 <p class="klein"><a href="datenschutz.html">Datenschutz</a></p>
+</section>
+
+<section lang="en" id="en">
+<h1>Kofferchaos help</h1>
+<p>Do you have a question or is something not working? Write to <a href="mailto:mollingtom1@gmail.com">mollingtom1@gmail.com</a>.</p>
+
+<h2>How do I play?</h2>
+<p>Tap a suitcase. If the path is clear, it rolls off in the direction of its arrow and into the matching plane. If that plane isn’t there yet, the suitcase waits on the baggage belt. There are only a few spots.</p>
+
+<h2>My purchase is missing</h2>
+<p>Tap “Pro” at the top right of the game, then “Restore purchases”. Your device must be signed in with the same Apple Account you used to buy.</p>
+
+<h2>How do I cancel the subscription?</h2>
+<p>Open the settings of your iPhone or iPad, tap your name at the top, then “Subscriptions”. Cancel at least 24 hours before it ends, otherwise it renews for another month.</p>
+
+<h2>How do I get a refund?</h2>
+<p>Refunds are handled by Apple. You can request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+<h2>My progress is gone</h2>
+<p>Your progress is stored only on your device. If you delete the app, it is deleted too. You can still restore your purchases.</p>
+
+<h2>How do I change the language?</h2>
+<p>Tap the flag at the very bottom of the start page.</p>
+
+<p class="klein"><a href="datenschutz.html">Privacy</a></p>
+</section>
+
+<section lang="fr" id="fr">
+<h1>Aide pour Kofferchaos</h1>
+<p>Tu as une question ou quelque chose ne marche pas ? Écris à <a href="mailto:mollingtom1@gmail.com">mollingtom1@gmail.com</a>.</p>
+
+<h2>Comment jouer ?</h2>
+<p>Touche une valise. Si la voie est libre, elle roule dans le sens de sa flèche jusqu’à l’avion de sa couleur. S’il n’est pas encore là, elle attend sur le tapis à bagages, où il y a peu de places.</p>
+
+<h2>Mon achat a disparu</h2>
+<p>Dans le jeu, touche « Pro » en haut à droite, puis « Restaurer les achats ». Ton appareil doit utiliser le même compte Apple que lors de l’achat.</p>
+
+<h2>Comment résilier l’abonnement ?</h2>
+<p>Ouvre les réglages de ton iPhone ou iPad, touche ton nom en haut, puis « Abonnements ». Résilie au moins 24 heures avant la fin, sinon il est prolongé d’un mois.</p>
+
+<h2>Comment être remboursé ?</h2>
+<p>C’est Apple qui gère les remboursements. Tu peux en demander un sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+<h2>Ma progression a disparu</h2>
+<p>Ta progression est uniquement sur ton appareil. Si tu supprimes l’app, elle est supprimée aussi. Tu peux quand même restaurer tes achats.</p>
+
+<h2>Comment changer de langue ?</h2>
+<p>Touche le drapeau tout en bas de la page d’accueil.</p>
+
+<p class="klein"><a href="datenschutz.html">Confidentialité</a></p>
+</section>
+
+<section lang="es" id="es">
+<h1>Ayuda de Kofferchaos</h1>
+<p>¿Tienes una pregunta o algo no funciona? Escribe a <a href="mailto:mollingtom1@gmail.com">mollingtom1@gmail.com</a>.</p>
+
+<h2>¿Cómo se juega?</h2>
+<p>Toca una maleta. Si la vía está libre, sale en la dirección de su flecha y llega al avión de su color. Si aún no ha llegado, espera en la cinta de equipaje, donde hay pocos sitios.</p>
+
+<h2>Mi compra ha desaparecido</h2>
+<p>En el juego, toca «Pro» arriba a la derecha y luego «Restaurar compras». Tu dispositivo debe usar la misma cuenta de Apple con la que compraste.</p>
+
+<h2>¿Cómo cancelo la suscripción?</h2>
+<p>Abre los ajustes de tu iPhone o iPad, toca tu nombre arriba y luego «Suscripciones». Cancela al menos 24 horas antes de que termine; si no, se renueva un mes más.</p>
+
+<h2>¿Cómo recupero mi dinero?</h2>
+<p>Los reembolsos los gestiona Apple. Puedes pedirlo en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+<h2>He perdido mi progreso</h2>
+<p>Tu progreso se guarda solo en tu dispositivo. Si borras la app, también se borra. Aun así puedes restaurar tus compras.</p>
+
+<h2>¿Cómo cambio el idioma?</h2>
+<p>Toca la bandera al final de la página de inicio.</p>
+
+<p class="klein"><a href="datenschutz.html">Privacidad</a></p>
+</section>
 </main>
+<script>const S=['de','en','fr','es'],z=()=>{let l=location.hash.slice(1);if(!S.includes(l))l=(navigator.languages||[navigator.language]).map(x=>String(x).slice(0,2)).find(x=>S.includes(x))||'en';document.documentElement.lang=l;for(const s of document.querySelectorAll('section'))s.hidden=s.lang!==l;for(const a of document.querySelectorAll('nav a'))a.className=a.lang===l?'da':'';for(const a of document.querySelectorAll('.klein a'))a.hash=l;document.title=document.querySelector('section:not([hidden]) h1').textContent+' – Kofferchaos'};addEventListener('hashchange',()=>{z();scrollTo(0,0)});z()</script>
 </body>
 </html>
